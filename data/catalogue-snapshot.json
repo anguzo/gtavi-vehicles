@@ -1,0 +1,6137 @@
+{
+  "roster_date": "2026-12-08",
+  "timesaver_date": "2026-11-23T08:00:00Z",
+  "sha256": {
+    "leonida-bay": "9413b544f6b03388891eacf505a49327571ef7c5e69bc29edc82963cb2b8d92f",
+    "timesaver": "74cbd05a06c34f13607db0b78ea17090744d6a7c5d4ebd6cc54a62f2bfe57282",
+    "gta-atlas": "b58ed0c263b42f318ffc4352d58cac29216f1401d7b882584857b0d5ec135379"
+  },
+  "roster": [
+    {
+      "id": "1010-cheetah",
+      "name": "Cheetah 1010",
+      "make": "Grotti",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/1010-cheetah"
+    },
+    {
+      "id": "1776-phantom",
+      "name": "Phantom 1776",
+      "make": "JoBuilt",
+      "class": "Trucks",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/1776-phantom"
+    },
+    {
+      "id": "8f-drafter",
+      "name": "8F Drafter",
+      "make": "Obey",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/8f-drafter"
+    },
+    {
+      "id": "acid-youga",
+      "name": "Acid Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/acid-youga"
+    },
+    {
+      "id": "ahol-blista",
+      "name": "Ahol Blista",
+      "make": "Dinka",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/ahol-blista"
+    },
+    {
+      "id": "akane",
+      "name": "Akane",
+      "make": "Declasse",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/akane"
+    },
+    {
+      "id": "aleutian",
+      "name": "Aleutian",
+      "make": "Vapid",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/aleutian"
+    },
+    {
+      "id": "allander",
+      "name": "Allander",
+      "make": "Karin",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/allander"
+    },
+    {
+      "id": "allegiance-dorado",
+      "name": "Allegiance Dorado",
+      "make": "Bravado",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/allegiance-dorado"
+    },
+    {
+      "id": "alpha-bison",
+      "name": "Alpha Bison",
+      "make": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/alpha-bison"
+    },
+    {
+      "id": "anarchist-dominator",
+      "name": "Anarchist Dominator",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/anarchist-dominator"
+    },
+    {
+      "id": "andrew-nodes-thrax",
+      "name": "Andrew Node's Thrax",
+      "make": "Truffade",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/andrew-nodes-thrax"
+    },
+    {
+      "id": "animus",
+      "name": "Animus",
+      "make": "Obey",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/animus"
+    },
+    {
+      "id": "apoc",
+      "name": "APOC",
+      "make": "Übermacht",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/apoc"
+    },
+    {
+      "id": "apocalypse-stallion",
+      "name": "Apocalypse Stallion",
+      "make": "Classique",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/apocalypse-stallion"
+    },
+    {
+      "id": "applesauce-bobcat",
+      "name": "Applesauce Bobcat",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/applesauce-bobcat"
+    },
+    {
+      "id": "arcturus-1993",
+      "name": "Arcturus",
+      "make": "Dundreary",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/arcturus-1993"
+    },
+    {
+      "id": "asterope-gz",
+      "name": "Asterope GZ",
+      "make": "Karin",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/asterope-gz"
+    },
+    {
+      "id": "astron",
+      "name": "Astron",
+      "make": "Pfister",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/astron"
+    },
+    {
+      "id": "audacity-sandking",
+      "name": "AudaCity Sandking",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/audacity-sandking"
+    },
+    {
+      "id": "axanthic-transgressor",
+      "name": "Axanthic Transgressor",
+      "make": "Sirius",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/axanthic-transgressor"
+    },
+    {
+      "id": "baller-st-d",
+      "name": "Baller ST-D",
+      "make": "Gallivanter",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/baller-st-d"
+    },
+    {
+      "id": "bandito-77",
+      "name": "Bandito '77",
+      "make": "BF",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/bandito-77"
+    },
+    {
+      "id": "banshee",
+      "name": "Bravado Banshee",
+      "make": "Bravado",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/banshee"
+    },
+    {
+      "id": "bareback-cypher",
+      "name": "Bareback Cypher",
+      "make": "Übermacht",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/bareback-cypher"
+    },
+    {
+      "id": "battler-picador",
+      "name": "Battler Picador",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/battler-picador"
+    },
+    {
+      "id": "beach-candy-bobcat",
+      "name": "Beach Candy Bobcat",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/beach-candy-bobcat"
+    },
+    {
+      "id": "beast-chino",
+      "name": "Beast Chino",
+      "make": "Dundreary",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/beast-chino"
+    },
+    {
+      "id": "beer-buggy-bandito",
+      "name": "Beer Buggy Bandito",
+      "make": "BF",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/beer-buggy-bandito"
+    },
+    {
+      "id": "beer-monster-marshall",
+      "name": "Beer Monster Marshall",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/beer-monster-marshall"
+    },
+    {
+      "id": "beer-nuts-yosemite",
+      "name": "Beer Nuts Yosemite",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/beer-nuts-yosemite"
+    },
+    {
+      "id": "benson-1997",
+      "name": "Benson",
+      "make": "Vapid",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/benson-1997"
+    },
+    {
+      "id": "biff",
+      "name": "Biff",
+      "make": "HVY",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/biff"
+    },
+    {
+      "id": "big-cat-furia",
+      "name": "Big Cat Furia",
+      "make": "Piccia",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/big-cat-furia"
+    },
+    {
+      "id": "big-shot-baller-std",
+      "name": "Big Shot Baller-STD",
+      "make": "Gallivanter",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/big-shot-baller-std"
+    },
+    {
+      "id": "bison",
+      "name": "Bravado Bison",
+      "make": "Bravado",
+      "class": "Off-road & pickups",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/bison"
+    },
+    {
+      "id": "bison-1800",
+      "name": "Bison 1800",
+      "make": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/bison-1800"
+    },
+    {
+      "id": "bison-3800",
+      "name": "Bison 3800",
+      "make": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/bison-3800"
+    },
+    {
+      "id": "bison-900-1995",
+      "name": "Bison 900",
+      "make": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/bison-900-1995"
+    },
+    {
+      "id": "bison-900-monster-truck",
+      "name": "Bison 900 '95 Monster",
+      "make": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/bison-900-monster-truck"
+    },
+    {
+      "id": "black-moth-kamacho",
+      "name": "Black Moth Kamacho",
+      "make": "Canis",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/black-moth-kamacho"
+    },
+    {
+      "id": "black-widow-emerus",
+      "name": "Black Widow Emerus",
+      "make": "Progen",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/black-widow-emerus"
+    },
+    {
+      "id": "blast",
+      "name": "Blast",
+      "make": "Mer-Can",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/blast"
+    },
+    {
+      "id": "blazin-phoenix",
+      "name": "Blazin' Phoenix",
+      "make": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/blazin-phoenix"
+    },
+    {
+      "id": "blista-1985",
+      "name": "Blista",
+      "make": "Dinka",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/blista-1985"
+    },
+    {
+      "id": "blood-moon-bandito",
+      "name": "Blood Moon Bandito",
+      "make": "BF",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/blood-moon-bandito"
+    },
+    {
+      "id": "bloodbath-phoenix",
+      "name": "Bloodbath Phoenix",
+      "make": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/bloodbath-phoenix"
+    },
+    {
+      "id": "bloodless-jugular",
+      "name": "Bloodless Jugular",
+      "make": "Ocelot",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/bloodless-jugular"
+    },
+    {
+      "id": "blue-drake-penumbra",
+      "name": "Blue Drake Penumbra",
+      "make": "Maibatsu",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/blue-drake-penumbra"
+    },
+    {
+      "id": "blue-silk-walton",
+      "name": "Blue Silk Walton",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/blue-silk-walton"
+    },
+    {
+      "id": "bobcat-500-1955",
+      "name": "Bobcat 500",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/bobcat-500-1955"
+    },
+    {
+      "id": "bobcat-xl",
+      "name": "Bobcat XL",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/bobcat-xl"
+    },
+    {
+      "id": "bogan",
+      "name": "Bogan",
+      "make": "Bravado",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/bogan"
+    },
+    {
+      "id": "booty-bang-cavalcade",
+      "name": "Booty Bang Cavalcade",
+      "make": "Albany",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/booty-bang-cavalcade"
+    },
+    {
+      "id": "born-free-deviant",
+      "name": "Born Free Deviant",
+      "make": "Schyster",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/born-free-deviant"
+    },
+    {
+      "id": "bourbon-windsor",
+      "name": "Bourbon Windsor",
+      "make": "Buckingham",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/bourbon-windsor"
+    },
+    {
+      "id": "boxville",
+      "name": "Boxville",
+      "make": "Brute",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/boxville"
+    },
+    {
+      "id": "brets-rebel",
+      "name": "Bret's Rebel",
+      "make": "Karin",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/brets-rebel"
+    },
+    {
+      "id": "broken-oak-bobcat",
+      "name": "Broken Oak Bobcat",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/broken-oak-bobcat"
+    },
+    {
+      "id": "bubblegum-growler",
+      "name": "Bubblegum Growler",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/bubblegum-growler"
+    },
+    {
+      "id": "buccaneer",
+      "name": "Buccaneer",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/buccaneer"
+    },
+    {
+      "id": "buffalo-2007",
+      "name": "Buffalo (2007)",
+      "make": "Bravado",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/buffalo-2007"
+    },
+    {
+      "id": "buffalo-2019",
+      "name": "Buffalo (2019)",
+      "make": "Bravado",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/buffalo-2019"
+    },
+    {
+      "id": "bugstars-burrito",
+      "name": "Bugstars Burrito",
+      "make": "Declasse",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/bugstars-burrito"
+    },
+    {
+      "id": "bullion-gauntlet",
+      "name": "Bullion Gauntlet",
+      "make": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/bullion-gauntlet"
+    },
+    {
+      "id": "burning-cypher",
+      "name": "Burning Cypher",
+      "make": "Übermacht",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/burning-cypher"
+    },
+    {
+      "id": "burrito-1998",
+      "name": "Burrito",
+      "make": "Declasse",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/burrito-1998"
+    },
+    {
+      "id": "busted-cheater-rebel",
+      "name": "Busted Cheater Rebel",
+      "make": "Karin",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/busted-cheater-rebel"
+    },
+    {
+      "id": "buttermilk-comet-retro",
+      "name": "Buttermilk Comet Retro",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/buttermilk-comet-retro"
+    },
+    {
+      "id": "caddy",
+      "name": "Caddy",
+      "make": "Nagasaki",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/caddy"
+    },
+    {
+      "id": "caddy-1982",
+      "name": "Caddy (1982)",
+      "make": "Nagasaki",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/caddy-1982"
+    },
+    {
+      "id": "caliente-picador",
+      "name": "Caliente Picador",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/caliente-picador"
+    },
+    {
+      "id": "caracara-4x4",
+      "name": "Caracara 4x4",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/caracara-4x4"
+    },
+    {
+      "id": "carbonizzare",
+      "name": "Grotti Carbonizzare",
+      "make": "Grotti",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/carbonizzare"
+    },
+    {
+      "id": "cavalcade-xl",
+      "name": "Cavalcade XL",
+      "make": "Albany",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/cavalcade-xl"
+    },
+    {
+      "id": "cereza-manana",
+      "name": "Cereza Manana",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/cereza-manana"
+    },
+    {
+      "id": "chameleon-elegy",
+      "name": "Chameleon Elegy",
+      "make": "Annis",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/chameleon-elegy"
+    },
+    {
+      "id": "charred-toros",
+      "name": "Charred Toros",
+      "make": "Pegassi",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/charred-toros"
+    },
+    {
+      "id": "chavos-xs",
+      "name": "Chavos XS",
+      "make": "Dinka",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/chavos-xs"
+    },
+    {
+      "id": "cheetah-1995",
+      "name": "Cheetah",
+      "make": "Grotti",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/cheetah-1995"
+    },
+    {
+      "id": "cherry-bomb-chino",
+      "name": "Cherry Bomb Chino",
+      "make": "Dundreary",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/cherry-bomb-chino"
+    },
+    {
+      "id": "cherry-popper-boxville",
+      "name": "Cherry Popper Boxville",
+      "make": "Brute",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/cherry-popper-boxville"
+    },
+    {
+      "id": "cheshire-rebel",
+      "name": "Cheshire Rebel",
+      "make": "Karin",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/cheshire-rebel"
+    },
+    {
+      "id": "chino",
+      "name": "Chino",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/chino"
+    },
+    {
+      "id": "circles-of-hell-youga",
+      "name": "Circles of Hell Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/circles-of-hell-youga"
+    },
+    {
+      "id": "citrus-ganado",
+      "name": "Citrus Ganado",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/citrus-ganado"
+    },
+    {
+      "id": "class-act-comet",
+      "name": "Class Act Comet",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/class-act-comet"
+    },
+    {
+      "id": "comet-retro-custom-2",
+      "name": "Comet '88",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/comet-retro-custom-2"
+    },
+    {
+      "id": "comet-s2",
+      "name": "Comet S2",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/comet-s2"
+    },
+    {
+      "id": "contender",
+      "name": "Contender",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/contender"
+    },
+    {
+      "id": "copperheads-gauntlet",
+      "name": "Copperheads Gauntlet",
+      "make": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/copperheads-gauntlet"
+    },
+    {
+      "id": "coquette",
+      "name": "Invetero Coquette D10",
+      "make": "Invetero",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/coquette"
+    },
+    {
+      "id": "coquette-1964",
+      "name": "Coquette (1964)",
+      "make": "Invetero",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/coquette-1964"
+    },
+    {
+      "id": "coquette-d10",
+      "name": "Coquette D10",
+      "make": "Invetero",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/coquette-d10"
+    },
+    {
+      "id": "cotton-candy-devanity",
+      "name": "Cotton Candy Devanity",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/cotton-candy-devanity"
+    },
+    {
+      "id": "cousin-carlos-akane",
+      "name": "Cousin Carlo's Akane",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/cousin-carlos-akane"
+    },
+    {
+      "id": "crawler-1982",
+      "name": "Crawler",
+      "make": "Canis",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/crawler-1982"
+    },
+    {
+      "id": "cuban-hermes",
+      "name": "Cuban Hermes",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/cuban-hermes"
+    },
+    {
+      "id": "cultivator-sandking",
+      "name": "Cultivator Sandking",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/cultivator-sandking"
+    },
+    {
+      "id": "cypher",
+      "name": "Cypher",
+      "make": "Übermacht",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/cypher"
+    },
+    {
+      "id": "d7700",
+      "name": "D7700",
+      "make": "Declasse",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/d7700"
+    },
+    {
+      "id": "dantes-vitello",
+      "name": "Dante's Vitello",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/dantes-vitello"
+    },
+    {
+      "id": "darkling-dominator",
+      "name": "Darkling Dominator",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/darkling-dominator"
+    },
+    {
+      "id": "devanity-1959",
+      "name": "Devanity",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/devanity-1959"
+    },
+    {
+      "id": "deviant",
+      "name": "Deviant",
+      "make": "Schyster",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/deviant"
+    },
+    {
+      "id": "devils-rope-gauntlet",
+      "name": "Devil's Rope Gauntlet",
+      "make": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/devils-rope-gauntlet"
+    },
+    {
+      "id": "diamond-jubilee",
+      "name": "Diamond Jubilee",
+      "make": "Buckingham",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/diamond-jubilee"
+    },
+    {
+      "id": "diy-chavos",
+      "name": "DIY Chavos",
+      "make": "Dinka",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/diy-chavos"
+    },
+    {
+      "id": "dolce-vita-rsx",
+      "name": "Dolce Vita RSX",
+      "make": "Grotti",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/dolce-vita-rsx"
+    },
+    {
+      "id": "dominator",
+      "name": "Vapid Dominator",
+      "make": "Vapid",
+      "class": "American muscle cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/dominator"
+    },
+    {
+      "id": "dominator-1965",
+      "name": "Dominator (1965)",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/dominator-1965"
+    },
+    {
+      "id": "dominator-asp",
+      "name": "Dominator ASP",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/dominator-asp"
+    },
+    {
+      "id": "dominator-buggy-1967",
+      "name": "Dominator Buggy",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/dominator-buggy-1967"
+    },
+    {
+      "id": "dominator-gt",
+      "name": "Dominator GT",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/dominator-gt"
+    },
+    {
+      "id": "dorado",
+      "name": "Dorado",
+      "make": "Bravado",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/dorado"
+    },
+    {
+      "id": "dragon-gate-furia",
+      "name": "Dragon Gate Furia",
+      "make": "Piccia",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/dragon-gate-furia"
+    },
+    {
+      "id": "drifter-elegy",
+      "name": "Drifter Elegy",
+      "make": "Annis",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/drifter-elegy"
+    },
+    {
+      "id": "driveshaft-banshee",
+      "name": "DriveShaft Banshee",
+      "make": "Bravado",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/driveshaft-banshee"
+    },
+    {
+      "id": "driveshaft-devanity",
+      "name": "DriveShaft Devanity",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/driveshaft-devanity"
+    },
+    {
+      "id": "driveshaft-gauntlet",
+      "name": "DriveShaft Gauntlet",
+      "make": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/driveshaft-gauntlet"
+    },
+    {
+      "id": "driveshaft-hustler",
+      "name": "DriveShaft Hustler",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/driveshaft-hustler"
+    },
+    {
+      "id": "driveshaft-journey",
+      "name": "DriveShaft Journey",
+      "make": "Osprey",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/driveshaft-journey"
+    },
+    {
+      "id": "driveshaft-marshall",
+      "name": "DriveShaft Marshall",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/driveshaft-marshall"
+    },
+    {
+      "id": "driveshaft-youga",
+      "name": "DriveShaft Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/driveshaft-youga"
+    },
+    {
+      "id": "dubsta",
+      "name": "Benefactor Dubsta",
+      "make": "Benefactor",
+      "class": "Off-road & pickups",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/dubsta"
+    },
+    {
+      "id": "dwnplys-schutzen",
+      "name": "DWNPLY's Schutzen",
+      "make": "Benefactor",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/dwnplys-schutzen"
+    },
+    {
+      "id": "elegy-1990",
+      "name": "Elegy",
+      "make": "Annis",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/elegy-1990"
+    },
+    {
+      "id": "elven-queen-youga",
+      "name": "Elven Queen Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/elven-queen-youga"
+    },
+    {
+      "id": "emancipator-stallion",
+      "name": "Emancipator Stallion",
+      "make": "Classique",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/emancipator-stallion"
+    },
+    {
+      "id": "emerus",
+      "name": "Emerus",
+      "make": "Progen",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/emerus"
+    },
+    {
+      "id": "emperor-2",
+      "name": "Emperor '85",
+      "make": "Albany",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/emperor-2"
+    },
+    {
+      "id": "endurance-mamba-gt",
+      "name": "Endurance Mamba GT",
+      "make": "Declasse",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/endurance-mamba-gt"
+    },
+    {
+      "id": "enforcer-coquette",
+      "name": "Enforcer Coquette",
+      "make": "Invetero",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/enforcer-coquette"
+    },
+    {
+      "id": "erotic-journey",
+      "name": "Erotic Journey",
+      "make": "Osprey",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/erotic-journey"
+    },
+    {
+      "id": "fatstaks-dubsta",
+      "name": "Fatstaks Dubsta",
+      "make": "Benefactor",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/fatstaks-dubsta"
+    },
+    {
+      "id": "feroci",
+      "name": "Feroci",
+      "make": "Bravado",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/feroci"
+    },
+    {
+      "id": "finns-reclaimer",
+      "name": "Finns Reclaimer",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/finns-reclaimer"
+    },
+    {
+      "id": "firebug-dominator",
+      "name": "Firebug Dominator",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/firebug-dominator"
+    },
+    {
+      "id": "flamingo-bobcat",
+      "name": "Flamingo Bobcat",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/flamingo-bobcat"
+    },
+    {
+      "id": "flower-child-woodland",
+      "name": "Flower Child Woodland",
+      "make": "Schyster",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/flower-child-woodland"
+    },
+    {
+      "id": "flower-powered-rancher",
+      "name": "Flower Powered Rancher",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/flower-powered-rancher"
+    },
+    {
+      "id": "fr36",
+      "name": "FR36",
+      "make": "Fathom",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/fr36"
+    },
+    {
+      "id": "freddies-dubsta",
+      "name": "Freddie's Dubsta",
+      "make": "Benefactor",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/freddies-dubsta"
+    },
+    {
+      "id": "fruit-outlet-walton",
+      "name": "Fruit Outlet Walton",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/fruit-outlet-walton"
+    },
+    {
+      "id": "furia",
+      "name": "Furia",
+      "make": "Grotti",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/furia"
+    },
+    {
+      "id": "futo",
+      "name": "Futo",
+      "make": "Karin",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/futo"
+    },
+    {
+      "id": "ganado-1970",
+      "name": "Ganado",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/ganado-1970"
+    },
+    {
+      "id": "gator-shack-bison",
+      "name": "Gator Shack Bison",
+      "make": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gator-shack-bison"
+    },
+    {
+      "id": "gauntlet-classic",
+      "name": "Gauntlet Custom '69",
+      "make": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/gauntlet-classic"
+    },
+    {
+      "id": "gauntlet-hellfire",
+      "name": "Gauntlet Hellfire",
+      "make": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/gauntlet-hellfire"
+    },
+    {
+      "id": "gentrifier-comet",
+      "name": "Gentrifier Comet",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gentrifier-comet"
+    },
+    {
+      "id": "getaway-grouse",
+      "name": "Getaway Grouse",
+      "make": "Willard",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/getaway-grouse"
+    },
+    {
+      "id": "ghosts-exposed-parkland",
+      "name": "Ghosts Exposed Parkland",
+      "make": "Declasse",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/ghosts-exposed-parkland"
+    },
+    {
+      "id": "gilded-dubsta",
+      "name": "Gilded Dubsta",
+      "make": "Benefactor",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gilded-dubsta"
+    },
+    {
+      "id": "gilf-windsor",
+      "name": "GILF Windsor",
+      "make": "Buckingham",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gilf-windsor"
+    },
+    {
+      "id": "glitterbomb-apoc",
+      "name": "Glitterbomb APOC",
+      "make": "Übermacht",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/glitterbomb-apoc"
+    },
+    {
+      "id": "gold-rope-infernus",
+      "name": "Gold Rope Infernus",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gold-rope-infernus"
+    },
+    {
+      "id": "gold-rush-tempesta",
+      "name": "Gold Rush Tempesta",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gold-rush-tempesta"
+    },
+    {
+      "id": "gold-scarab-windsor",
+      "name": "Gold Scarab Windsor",
+      "make": "Buckingham",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gold-scarab-windsor"
+    },
+    {
+      "id": "golfer-1932",
+      "name": "Golfer",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/golfer-1932"
+    },
+    {
+      "id": "gradys-slamvan",
+      "name": "Grady's Slamvan",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gradys-slamvan"
+    },
+    {
+      "id": "granger",
+      "name": "Declasse Granger 3600LX",
+      "make": "Declasse",
+      "class": "Off-road & pickups",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/granger"
+    },
+    {
+      "id": "granger-3600lx",
+      "name": "Granger 3600LX",
+      "make": "Declasse",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/granger-3600lx"
+    },
+    {
+      "id": "gravekeeper-walton",
+      "name": "Gravekeeper Walton",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gravekeeper-walton"
+    },
+    {
+      "id": "gresley-xt",
+      "name": "Gresley XT",
+      "make": "Bravado",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/gresley-xt"
+    },
+    {
+      "id": "greta",
+      "name": "Greta",
+      "make": "BF",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/greta"
+    },
+    {
+      "id": "grouse-1992",
+      "name": "Grouse",
+      "make": "Willard",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/grouse-1992"
+    },
+    {
+      "id": "growler",
+      "name": "Growler",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/growler"
+    },
+    {
+      "id": "guardian-tx2",
+      "name": "Guardian TX2",
+      "make": "Vapid",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/guardian-tx2"
+    },
+    {
+      "id": "gunrunner-kamacho",
+      "name": "Gunrunner Kamacho",
+      "make": "Canis",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/gunrunner-kamacho"
+    },
+    {
+      "id": "hauler",
+      "name": "Hauler",
+      "make": "Jobuilt",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/hauler"
+    },
+    {
+      "id": "hellion",
+      "name": "Hellion",
+      "make": "Annis",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/hellion"
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/hermes"
+    },
+    {
+      "id": "holdout-sungrazer",
+      "name": "Holdout Sungrazer",
+      "make": "Sirius",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/holdout-sungrazer"
+    },
+    {
+      "id": "honeycomb-emerus",
+      "name": "Honeycomb Emerus",
+      "make": "Progen",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/honeycomb-emerus"
+    },
+    {
+      "id": "hornet-growler",
+      "name": "Hornet Growler",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/hornet-growler"
+    },
+    {
+      "id": "hustler",
+      "name": "Hustler",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/hustler"
+    },
+    {
+      "id": "impaler-1980",
+      "name": "Impaler (1980)",
+      "make": "Declasse",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/impaler-1980"
+    },
+    {
+      "id": "impaler-2020",
+      "name": "Impaler (2020)",
+      "make": "Declasse",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/impaler-2020"
+    },
+    {
+      "id": "impaler-sz",
+      "name": "Impaler SZ",
+      "make": "Declasse",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/impaler-sz"
+    },
+    {
+      "id": "infernus-1996",
+      "name": "Infernus",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/infernus-1996"
+    },
+    {
+      "id": "injection",
+      "name": "Injection '73",
+      "make": "BF",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/injection"
+    },
+    {
+      "id": "interdimensional-youga",
+      "name": "Interdimensional Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/interdimensional-youga"
+    },
+    {
+      "id": "intruder",
+      "name": "Intruder",
+      "make": "Karin",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/intruder"
+    },
+    {
+      "id": "iota",
+      "name": "Iota",
+      "make": "Maibatsu",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/iota"
+    },
+    {
+      "id": "itali-rsx",
+      "name": "Itali RSX",
+      "make": "Grotti",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/itali-rsx"
+    },
+    {
+      "id": "jackals-caracara",
+      "name": "Jackals Caracara",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/jackals-caracara"
+    },
+    {
+      "id": "journey-1978",
+      "name": "Journey",
+      "make": "Zirconium",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/journey-1978"
+    },
+    {
+      "id": "jubilee",
+      "name": "Jubilee",
+      "make": "Enus",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/jubilee"
+    },
+    {
+      "id": "jugular",
+      "name": "Jugular",
+      "make": "Ocelot",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/jugular"
+    },
+    {
+      "id": "kamacho",
+      "name": "Kamacho",
+      "make": "Canis",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/kamacho"
+    },
+    {
+      "id": "kinetic-dominator",
+      "name": "Kinetic Dominator",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/kinetic-dominator"
+    },
+    {
+      "id": "king-of-swing-youga",
+      "name": "King of Swing Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/king-of-swing-youga"
+    },
+    {
+      "id": "lagoon-schafter",
+      "name": "Lagoon Schafter",
+      "make": "Benefactor",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/lagoon-schafter"
+    },
+    {
+      "id": "landstalker-xl",
+      "name": "Landstalker XL",
+      "make": "Dundreary",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/landstalker-xl"
+    },
+    {
+      "id": "lasso-1990",
+      "name": "Lasso",
+      "make": "Willard",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/lasso-1990"
+    },
+    {
+      "id": "lipgloss-vitello",
+      "name": "Lipgloss Vitello",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/lipgloss-vitello"
+    },
+    {
+      "id": "love-buggy-outlaw",
+      "name": "Love Buggy Outlaw",
+      "make": "Mer-Can",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/love-buggy-outlaw"
+    },
+    {
+      "id": "love-fist-youga",
+      "name": "Love Fist Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/love-fist-youga"
+    },
+    {
+      "id": "lowline",
+      "name": "Lowline",
+      "make": "Vapid",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/lowline"
+    },
+    {
+      "id": "lustrous-toros",
+      "name": "Lustrous Toros",
+      "make": "Pegassi",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/lustrous-toros"
+    },
+    {
+      "id": "mamba-gt",
+      "name": "Mamba GT",
+      "make": "Declasse",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/mamba-gt"
+    },
+    {
+      "id": "manana",
+      "name": "Manana",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/manana"
+    },
+    {
+      "id": "marshall",
+      "name": "Marshall",
+      "make": "Cheval",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/marshall"
+    },
+    {
+      "id": "marthas-vamos",
+      "name": "Martha's Vamos",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/marthas-vamos"
+    },
+    {
+      "id": "mb2-10",
+      "name": "MB2-10",
+      "make": "Jobuilt",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/mb2-10"
+    },
+    {
+      "id": "mesa",
+      "name": "Mesa",
+      "make": "Canis",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/mesa"
+    },
+    {
+      "id": "mojito-tempesta",
+      "name": "Mojito Tempesta",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/mojito-tempesta"
+    },
+    {
+      "id": "monster-futo",
+      "name": "Monster Futo",
+      "make": "Karin",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/monster-futo"
+    },
+    {
+      "id": "montagne",
+      "name": "Montagne",
+      "make": "Vapid",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/montagne"
+    },
+    {
+      "id": "montagne-pickup",
+      "name": "Montagne Pickup",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/montagne-pickup"
+    },
+    {
+      "id": "montagne-xl",
+      "name": "Montagne XL",
+      "make": "Vapid",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/montagne-xl"
+    },
+    {
+      "id": "moocher-1983",
+      "name": "Moocher",
+      "make": "Willard",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/moocher-1983"
+    },
+    {
+      "id": "moses-sultan",
+      "name": "Moses' Sultan",
+      "make": "Emperor",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/moses-sultan"
+    },
+    {
+      "id": "mountain-yosemite",
+      "name": "Mountain Yosemite",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/mountain-yosemite"
+    },
+    {
+      "id": "muckspreader-bandito",
+      "name": "Muckspreader Bandito",
+      "make": "BF",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/muckspreader-bandito"
+    },
+    {
+      "id": "mud-crasher-rancher",
+      "name": "Mud Crasher Rancher",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/mud-crasher-rancher"
+    },
+    {
+      "id": "mule",
+      "name": "Mule",
+      "make": "Maibatsu",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/mule"
+    },
+    {
+      "id": "murica-dominator",
+      "name": "Murica Dominator",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/murica-dominator"
+    },
+    {
+      "id": "nancys-crawler",
+      "name": "Nancy's Crawler",
+      "make": "Canis",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/nancys-crawler"
+    },
+    {
+      "id": "narcos-cavalcade",
+      "name": "Narcos Cavalcade",
+      "make": "Albany",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/narcos-cavalcade"
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "make": "Pfister",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/neon"
+    },
+    {
+      "id": "nightlight-schafter",
+      "name": "Nightlight Schafter",
+      "make": "Benefactor",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/nightlight-schafter"
+    },
+    {
+      "id": "old-glory-caracara",
+      "name": "Old Glory Caracara",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/old-glory-caracara"
+    },
+    {
+      "id": "oubliette-coquette",
+      "name": "Oubliette Coquette",
+      "make": "Invetero",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/oubliette-coquette"
+    },
+    {
+      "id": "outlaw",
+      "name": "Outlaw",
+      "make": "Nagasaki",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/outlaw"
+    },
+    {
+      "id": "packer",
+      "name": "Packer",
+      "make": "MTL",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/packer"
+    },
+    {
+      "id": "paragon-r-2",
+      "name": "Paragon",
+      "make": "Ascot",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/paragon-r-2"
+    },
+    {
+      "id": "parkland-1971",
+      "name": "Parkland",
+      "make": "Declasse",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/parkland-1971"
+    },
+    {
+      "id": "party-girl-penumbra",
+      "name": "Party Girl Penumbra",
+      "make": "Maibatsu",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/party-girl-penumbra"
+    },
+    {
+      "id": "patriot-mil-spec",
+      "name": "Patriot",
+      "make": "Mammoth",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/patriot-mil-spec"
+    },
+    {
+      "id": "penumbra",
+      "name": "Penumbra",
+      "make": "Maibatsu",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/penumbra"
+    },
+    {
+      "id": "penumbra-ff",
+      "name": "Penumbra FF",
+      "make": "Maibatsu",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/penumbra-ff"
+    },
+    {
+      "id": "penumbra-paul-walker-tribute",
+      "name": "Penumbra (Paul Walker Tribute)",
+      "make": "Maibatsu",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/penumbra-paul-walker-tribute"
+    },
+    {
+      "id": "peppermint-stanier",
+      "name": "Peppermint Stanier",
+      "make": "Vapid",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/peppermint-stanier"
+    },
+    {
+      "id": "phantom-custom-1981",
+      "name": "Phantom Custom",
+      "make": "Jobuilt",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/phantom-custom-1981"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "make": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/phoenix"
+    },
+    {
+      "id": "picador-1972",
+      "name": "Picador",
+      "make": "Cheval",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/picador-1972"
+    },
+    {
+      "id": "pink-gin-tulip",
+      "name": "Pink Gin Tulip",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/pink-gin-tulip"
+    },
+    {
+      "id": "pink-licorice-astron",
+      "name": "Pink Licorice Astron",
+      "make": "Pfister",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/pink-licorice-astron"
+    },
+    {
+      "id": "pink-sunset-baller",
+      "name": "Pink Sunset Baller",
+      "make": "Gallivanter",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/pink-sunset-baller"
+    },
+    {
+      "id": "pixel-elegy",
+      "name": "Pixel Elegy",
+      "make": "Annis",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/pixel-elegy"
+    },
+    {
+      "id": "pmp-700",
+      "name": "PMP 700",
+      "make": "Schyster",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/pmp-700"
+    },
+    {
+      "id": "police-tempesta",
+      "name": "Valiant Tempesta (Police)",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/police-tempesta"
+    },
+    {
+      "id": "pop-art-cypher",
+      "name": "Pop Art Cypher",
+      "make": "Übermacht",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/pop-art-cypher"
+    },
+    {
+      "id": "preachers-moocher",
+      "name": "Preacher's Moocher",
+      "make": "Willard",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/preachers-moocher"
+    },
+    {
+      "id": "preziosa-cheetah",
+      "name": "Preziosa Cheetah",
+      "make": "Grotti",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/preziosa-cheetah"
+    },
+    {
+      "id": "primo",
+      "name": "Primo",
+      "make": "Albany",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/primo"
+    },
+    {
+      "id": "princess-jubilee",
+      "name": "Princess Jubilee",
+      "make": "Buckingham",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/princess-jubilee"
+    },
+    {
+      "id": "purple-drank-emerus",
+      "name": "Purple Drank Emerus",
+      "make": "Progen",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/purple-drank-emerus"
+    },
+    {
+      "id": "queen-bee-paragon",
+      "name": "Queen Bee Paragon",
+      "make": "Ascot",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/queen-bee-paragon"
+    },
+    {
+      "id": "raiden",
+      "name": "Raiden",
+      "make": "Coil",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/raiden"
+    },
+    {
+      "id": "rampant-stallion",
+      "name": "Rampant Stallion",
+      "make": "Classique",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/rampant-stallion"
+    },
+    {
+      "id": "rancher",
+      "name": "Declasse Rancher",
+      "make": "Declasse",
+      "class": "Off-road & pickups",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/rancher"
+    },
+    {
+      "id": "rauls-coquette-classic",
+      "name": "Raul's Coquette Classic",
+      "make": "Invetero",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/rauls-coquette-classic"
+    },
+    {
+      "id": "rauls-tempesta",
+      "name": "Raul's Tempesta",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/rauls-tempesta"
+    },
+    {
+      "id": "rebel",
+      "name": "Rebel",
+      "make": "Karin",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/rebel"
+    },
+    {
+      "id": "rebla-gts",
+      "name": "Rebla GTS",
+      "make": "Übermacht",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/rebla-gts"
+    },
+    {
+      "id": "reclaimer",
+      "name": "Reclaimer",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/reclaimer"
+    },
+    {
+      "id": "reclaimer-1970",
+      "name": "Reclaimer (1970)",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/reclaimer-1970"
+    },
+    {
+      "id": "red-apple-orchard-rancher",
+      "name": "Red Apple Orchard Rancher",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/red-apple-orchard-rancher"
+    },
+    {
+      "id": "red-hot-hustler",
+      "name": "Red Hot Hustler",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/red-hot-hustler"
+    },
+    {
+      "id": "red-queen-dubsta",
+      "name": "Red Queen Dubsta",
+      "make": "Benefactor",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/red-queen-dubsta"
+    },
+    {
+      "id": "revenant-gauntlet",
+      "name": "Revenant Gauntlet",
+      "make": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/revenant-gauntlet"
+    },
+    {
+      "id": "revival-kit-car",
+      "name": "Revival Kit Car",
+      "make": "Reynolds",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/revival-kit-car"
+    },
+    {
+      "id": "riata",
+      "name": "Riata",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/riata"
+    },
+    {
+      "id": "riata-classic",
+      "name": "Riata Classic",
+      "make": "Vapid",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/riata-classic"
+    },
+    {
+      "id": "rocket-slamvan",
+      "name": "Rocket Slamvan",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/rocket-slamvan"
+    },
+    {
+      "id": "royal-ruby-emerus",
+      "name": "Royal Ruby Emerus",
+      "make": "Progen",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/royal-ruby-emerus"
+    },
+    {
+      "id": "rubble",
+      "name": "Rubble",
+      "make": "JoBuilt",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/rubble"
+    },
+    {
+      "id": "ruiner",
+      "name": "Ruiner",
+      "make": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/ruiner"
+    },
+    {
+      "id": "rumpo",
+      "name": "Rumpo",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/rumpo"
+    },
+    {
+      "id": "sals-chino",
+      "name": "Sal's Chino",
+      "make": "Dundreary",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/sals-chino"
+    },
+    {
+      "id": "sandking-xl",
+      "name": "Sandking XL",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/sandking-xl"
+    },
+    {
+      "id": "sandking-xt",
+      "name": "Sandking XT",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/sandking-xt"
+    },
+    {
+      "id": "schafter-s",
+      "name": "Schafter S",
+      "make": "Benefactor",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/schafter-s"
+    },
+    {
+      "id": "schafter-v12",
+      "name": "Schafter V12",
+      "make": "Benefactor",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/schafter-v12"
+    },
+    {
+      "id": "schutzen",
+      "name": "Schutzen",
+      "make": "Benefactor",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/schutzen"
+    },
+    {
+      "id": "seafoam-picador",
+      "name": "Seafoam Picador",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/seafoam-picador"
+    },
+    {
+      "id": "seaspray-emerus",
+      "name": "Seaspray Emerus",
+      "make": "Progen",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/seaspray-emerus"
+    },
+    {
+      "id": "sentinel-1985",
+      "name": "Sentinel",
+      "make": "Übermacht",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/sentinel-1985"
+    },
+    {
+      "id": "shes-all-that-blista",
+      "name": "She's All That Blista",
+      "make": "Dinka",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/shes-all-that-blista"
+    },
+    {
+      "id": "shifter",
+      "name": "Shifter",
+      "make": "Vapid",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/shifter"
+    },
+    {
+      "id": "shrimp-and-save-shifter",
+      "name": "Shrimp and Save Shifter",
+      "make": "Vapid",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/shrimp-and-save-shifter"
+    },
+    {
+      "id": "shuttle",
+      "name": "Shuttle",
+      "make": "Vapid",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/shuttle"
+    },
+    {
+      "id": "slamvan",
+      "name": "Slamvan",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/slamvan"
+    },
+    {
+      "id": "sludge-wraith-injection",
+      "name": "Sludge Wraith Injection",
+      "make": "BF",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/sludge-wraith-injection"
+    },
+    {
+      "id": "smuggler-caracara",
+      "name": "Smuggler Caracara",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/smuggler-caracara"
+    },
+    {
+      "id": "smush-ganado",
+      "name": "Smush! Ganado",
+      "make": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/smush-ganado"
+    },
+    {
+      "id": "soaring-phoenix",
+      "name": "Soaring Phoenix",
+      "make": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/soaring-phoenix"
+    },
+    {
+      "id": "sojourn",
+      "name": "Sojourn",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/sojourn"
+    },
+    {
+      "id": "speedo",
+      "name": "Speedo",
+      "make": "Vapid",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/speedo"
+    },
+    {
+      "id": "spiderweb-coquette",
+      "name": "Spiderweb Coquette",
+      "make": "Invetero",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/spiderweb-coquette"
+    },
+    {
+      "id": "splattered-vitello",
+      "name": "Splattered Vitello",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/splattered-vitello"
+    },
+    {
+      "id": "springtime-sungrazer",
+      "name": "Springtime Sungrazer",
+      "make": "Sirius",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/springtime-sungrazer"
+    },
+    {
+      "id": "spritz",
+      "name": "Spritz",
+      "make": "Benefactor",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/spritz"
+    },
+    {
+      "id": "stallion",
+      "name": "Stallion",
+      "make": "Classique",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/stallion"
+    },
+    {
+      "id": "stanier",
+      "name": "’55 Vapid Stanier",
+      "make": "Vapid",
+      "class": "Sedans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/stanier"
+    },
+    {
+      "id": "stanier-1955",
+      "name": "Stanier (1955)",
+      "make": "Vapid",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/stanier-1955"
+    },
+    {
+      "id": "stanier-g2",
+      "name": "Stanier G2",
+      "make": "Vapid",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/stanier-g2"
+    },
+    {
+      "id": "status-rsx",
+      "name": "Status RSX",
+      "make": "Grotti",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/status-rsx"
+    },
+    {
+      "id": "stockade",
+      "name": "Stockade",
+      "make": "Brute",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/stockade"
+    },
+    {
+      "id": "sugoi",
+      "name": "Sugoi",
+      "make": "Dinka",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/sugoi"
+    },
+    {
+      "id": "sultan",
+      "name": "Sultan",
+      "make": "Karin",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/sultan"
+    },
+    {
+      "id": "sungrazer-1961",
+      "name": "Sungrazer",
+      "make": "Sirius",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/sungrazer-1961"
+    },
+    {
+      "id": "sunrise-emperor",
+      "name": "Sunrise Emperor",
+      "make": "Albany",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/sunrise-emperor"
+    },
+    {
+      "id": "survivor-riata",
+      "name": "Survivor Riata",
+      "make": "Vapid",
+      "class": "SUVs",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/survivor-riata"
+    },
+    {
+      "id": "swamp-blaster",
+      "name": "Swamp Blaster",
+      "make": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/swamp-blaster"
+    },
+    {
+      "id": "taco-van",
+      "name": "Taco Van",
+      "make": "Brute",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/taco-van"
+    },
+    {
+      "id": "tailgater-s",
+      "name": "Tailgater S",
+      "make": "Obey",
+      "class": "Compacts & hatchbacks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/tailgater-s"
+    },
+    {
+      "id": "tap-tap-walton",
+      "name": "Tap-Tap Walton",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/tap-tap-walton"
+    },
+    {
+      "id": "tempesta",
+      "name": "Pegassi Tempesta",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/tempesta"
+    },
+    {
+      "id": "teniente-manana",
+      "name": "Teniente Manana",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/teniente-manana"
+    },
+    {
+      "id": "third-eye-youga",
+      "name": "Third Eye Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/third-eye-youga"
+    },
+    {
+      "id": "thirsty-grouse",
+      "name": "Thirsty Grouse",
+      "make": "Willard",
+      "class": "Sedans & station wagons",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/thirsty-grouse"
+    },
+    {
+      "id": "thrax",
+      "name": "Thrax",
+      "make": "Truffade",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/thrax"
+    },
+    {
+      "id": "toros",
+      "name": "Toros",
+      "make": "Pegassi",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/toros"
+    },
+    {
+      "id": "transgressor-1967",
+      "name": "Transgressor",
+      "make": "Sirius",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/transgressor-1967"
+    },
+    {
+      "id": "transient",
+      "name": "Transient",
+      "make": "Willard",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/transient"
+    },
+    {
+      "id": "trash-rebel",
+      "name": "Trash Rebel",
+      "make": "Karin",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/trash-rebel"
+    },
+    {
+      "id": "trippin-picador",
+      "name": "Trippin' Picador",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/trippin-picador"
+    },
+    {
+      "id": "tropic-dawn-youga",
+      "name": "Tropic Dawn Youga",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/tropic-dawn-youga"
+    },
+    {
+      "id": "trotter-1995",
+      "name": "Trotter",
+      "make": "Willard",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/trotter-1995"
+    },
+    {
+      "id": "truth-justice-caracara",
+      "name": "Truth & Justice Caracara",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/truth-justice-caracara"
+    },
+    {
+      "id": "truther-burrito",
+      "name": "Truther Burrito",
+      "make": "Declasse",
+      "class": "Vans",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/truther-burrito"
+    },
+    {
+      "id": "tsunami-zorrusso",
+      "name": "Tsunami Zorrusso",
+      "make": "Granforma",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/tsunami-zorrusso"
+    },
+    {
+      "id": "tulip",
+      "name": "Declasse Tulip",
+      "make": "Declasse",
+      "class": "American muscle cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/tulip"
+    },
+    {
+      "id": "tulip-m-100",
+      "name": "Tulip M-100",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/tulip-m-100"
+    },
+    {
+      "id": "turbo-ruiner",
+      "name": "Turbo Ruiner",
+      "make": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/turbo-ruiner"
+    },
+    {
+      "id": "twinstripe-vigero",
+      "name": "Twinstripe Vigero",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/twinstripe-vigero"
+    },
+    {
+      "id": "v-str",
+      "name": "V-STR",
+      "make": "Albany",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/v-str"
+    },
+    {
+      "id": "vamos-1974",
+      "name": "Vamos",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/vamos-1974"
+    },
+    {
+      "id": "vanessas-growler",
+      "name": "Vanessa's Growler",
+      "make": "Pfister",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/vanessas-growler"
+    },
+    {
+      "id": "vectre",
+      "name": "Vectre",
+      "make": "Emperor",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/vectre"
+    },
+    {
+      "id": "venomous-marshall",
+      "name": "Venomous Marshall",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/venomous-marshall"
+    },
+    {
+      "id": "venturas-blvd-elegy-90",
+      "name": "Venturas BLVD Elegy '90",
+      "make": "Annis",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/venturas-blvd-elegy-90"
+    },
+    {
+      "id": "verdant-buccaneer",
+      "name": "Verdant Buccaneer",
+      "make": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/verdant-buccaneer"
+    },
+    {
+      "id": "verus",
+      "name": "Verus",
+      "make": "Dinka",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/verus"
+    },
+    {
+      "id": "vice-vinyl-coquette",
+      "name": "Vice Vinyl Coquette",
+      "make": "Invetero",
+      "class": "Sports & supercars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/vice-vinyl-coquette"
+    },
+    {
+      "id": "vigero-zx-convertible",
+      "name": "Vigero ZX Convertible",
+      "make": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/vigero-zx-convertible"
+    },
+    {
+      "id": "vitello",
+      "name": "Vitello",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/vitello"
+    },
+    {
+      "id": "vivanite",
+      "name": "Vivanite",
+      "make": "Karin",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/vivanite"
+    },
+    {
+      "id": "walton-1981",
+      "name": "Walton",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/walton-1981"
+    },
+    {
+      "id": "wastelander",
+      "name": "Wastelander",
+      "make": "MTL",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/wastelander"
+    },
+    {
+      "id": "windsor-drop",
+      "name": "Windsor Drop",
+      "make": "Enus",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/windsor-drop"
+    },
+    {
+      "id": "woodland-1985",
+      "name": "Woodland",
+      "make": "Schyster",
+      "class": "Sedans & station wagons",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/woodland-1985"
+    },
+    {
+      "id": "wymans-dominator-buggy",
+      "name": "Wyman's Dominator Buggy",
+      "make": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/wymans-dominator-buggy"
+    },
+    {
+      "id": "xls",
+      "name": "XLS",
+      "make": "Benefactor",
+      "class": "SUVs",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/xls"
+    },
+    {
+      "id": "yagos-elegy",
+      "name": "Yago's Elegy",
+      "make": "Annis",
+      "class": "Muscle & personal luxury cars",
+      "roster_status": "single-source",
+      "url": "https://leonidabay.com/en/vehicles/yagos-elegy"
+    },
+    {
+      "id": "yankee-1980",
+      "name": "Yankee",
+      "make": "Vapid",
+      "class": "Trucks",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/yankee-1980"
+    },
+    {
+      "id": "yosemite-1500",
+      "name": "Yosemite 1500",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/yosemite-1500"
+    },
+    {
+      "id": "yosemite-1967",
+      "name": "Yosemite",
+      "make": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/yosemite-1967"
+    },
+    {
+      "id": "youga-classic-2",
+      "name": "Youga '74",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/youga-classic-2"
+    },
+    {
+      "id": "youga-xl-1979",
+      "name": "Youga XL",
+      "make": "Bravado",
+      "class": "Vans",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/youga-xl-1979"
+    },
+    {
+      "id": "zorrusso",
+      "name": "Zorrusso",
+      "make": "Pegassi",
+      "class": "Sports & supercars",
+      "roster_status": "released",
+      "url": "https://leonidabay.com/en/vehicles/zorrusso"
+    }
+  ],
+  "panels": [
+    {
+      "id": "albany-buccaneer-65",
+      "name": "Albany Buccaneer '65",
+      "make": "Albany",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.2,
+        "acceleration": 4.1,
+        "asphalt": 3.2,
+        "off_road": 3.9,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/buccaneer"
+      ]
+    },
+    {
+      "id": "albany-devanity-59",
+      "name": "Albany DeVanity '59",
+      "make": "Albany",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4,
+        "acceleration": 4.5,
+        "asphalt": 3.2,
+        "off_road": 4.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/cadillac-eldorado-1959"
+      ]
+    },
+    {
+      "id": "albany-emperor-85",
+      "name": "Albany Emperor '85",
+      "make": "Albany",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.3,
+        "acceleration": 3.0,
+        "asphalt": 2.7,
+        "off_road": 3.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/emperor"
+      ]
+    },
+    {
+      "id": "albany-manana-77",
+      "name": "Albany Manana '77",
+      "make": "Albany",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.7,
+        "acceleration": 3.6,
+        "asphalt": 3.4,
+        "off_road": 3.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/manana"
+      ]
+    },
+    {
+      "id": "annis-elegy-90",
+      "name": "Annis Elegy '90",
+      "make": "Annis",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.5,
+        "acceleration": 6.4,
+        "asphalt": 4.9,
+        "off_road": 3.9,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/elegy-retro-custom",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "annis-hellion-95",
+      "name": "Annis Hellion '95",
+      "make": "Annis",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.1,
+        "acceleration": 3.4,
+        "asphalt": 3.0,
+        "off_road": 6.7,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/hellion"
+      ]
+    },
+    {
+      "id": "bf-injection-73",
+      "name": "BF Injection '73",
+      "make": "BF",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.0,
+        "acceleration": 6.0,
+        "asphalt": 3.9,
+        "off_road": 7.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/injection"
+      ]
+    },
+    {
+      "id": "bravado-bison-900-95",
+      "name": "Bravado Bison 900 '95",
+      "make": "Bravado",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.1,
+        "acceleration": 4.6,
+        "asphalt": 2.8,
+        "off_road": 6.7,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/bison-900-1995"
+      ]
+    },
+    {
+      "id": "bravado-bison-900-95-lifted",
+      "name": "Bravado Bison 900 '95 (Lifted)",
+      "make": "Bravado",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.8,
+        "acceleration": 4.2,
+        "asphalt": 2.7,
+        "off_road": 7.1,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/bison-900-monster-truck"
+      ]
+    },
+    {
+      "id": "bravado-buffalo-07",
+      "name": "Bravado Buffalo '07",
+      "make": "Bravado",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.2,
+        "acceleration": 5.4,
+        "asphalt": 4.3,
+        "off_road": 4.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/buffalo"
+      ]
+    },
+    {
+      "id": "bravado-buffalo-19",
+      "name": "Bravado Buffalo '19",
+      "make": "Bravado",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.5,
+        "acceleration": 6.4,
+        "asphalt": 4.7,
+        "off_road": 4.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/buffalo-stx"
+      ]
+    },
+    {
+      "id": "bravado-gauntlet-custom-69",
+      "name": "Bravado Gauntlet Custom '69",
+      "make": "Bravado",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.4,
+        "acceleration": 5.0,
+        "asphalt": 3.6,
+        "off_road": 3.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/gauntlet-classic"
+      ]
+    },
+    {
+      "id": "bravado-youga-74",
+      "name": "Bravado Youga '74",
+      "make": "Bravado",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.0,
+        "acceleration": 2.6,
+        "asphalt": 3.2,
+        "off_road": 3.1,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/youga-classic"
+      ]
+    },
+    {
+      "id": "canis-crawler-82",
+      "name": "Canis Crawler '82",
+      "make": "Canis",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.7,
+        "acceleration": 3.0,
+        "asphalt": 3.3,
+        "off_road": 6.6,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/jeep-scrambler-cj-8"
+      ]
+    },
+    {
+      "id": "classique-stallion-68",
+      "name": "Classique Stallion '68",
+      "make": "Classique",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.5,
+        "acceleration": 5.7,
+        "asphalt": 3.7,
+        "off_road": 4.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/stallion"
+      ]
+    },
+    {
+      "id": "declasse-akane",
+      "name": "Declasse Akane",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.3,
+        "acceleration": 5.0,
+        "asphalt": 3.5,
+        "off_road": 4.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/chevrolet-sonic",
+        "https://gtascoop.com/wiki/vehicles/",
+        "https://www.youtube.com/watch?v=QB-sIjteJoo&t=140s"
+      ]
+    },
+    {
+      "id": "declasse-bobcat-xl-84",
+      "name": "Declasse Bobcat XL '84",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.2,
+        "acceleration": 4.7,
+        "asphalt": 3.2,
+        "off_road": 4.9,
+        "strength": 3.2
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/bobcat-xl"
+      ]
+    },
+    {
+      "id": "declasse-burrito-98",
+      "name": "Declasse Burrito '98",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.4,
+        "acceleration": 3.8,
+        "asphalt": 3.4,
+        "off_road": 3.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/burrito"
+      ]
+    },
+    {
+      "id": "declasse-impaler-20",
+      "name": "Declasse Impaler '20",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.6,
+        "acceleration": 5.3,
+        "asphalt": 3.9,
+        "off_road": 4.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/chevrolet-impala-10th-gen"
+      ]
+    },
+    {
+      "id": "declasse-impaler-80",
+      "name": "Declasse Impaler '80",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.1,
+        "acceleration": 4.0,
+        "asphalt": 3.4,
+        "off_road": 3.6,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/impaler-lx",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "declasse-impaler-sz-95",
+      "name": "Declasse Impaler SZ '95",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 4.8,
+        "asphalt": 3.8,
+        "off_road": 4.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/impaler-sz"
+      ]
+    },
+    {
+      "id": "declasse-picador-72",
+      "name": "Declasse Picador '72",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.1,
+        "acceleration": 4.8,
+        "asphalt": 3.4,
+        "off_road": 4.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/picador"
+      ]
+    },
+    {
+      "id": "declasse-rancher-86",
+      "name": "Declasse Rancher '86",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.1,
+        "acceleration": 3.1,
+        "asphalt": 3.1,
+        "off_road": 6.6,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/rancher"
+      ]
+    },
+    {
+      "id": "declasse-tulip-72",
+      "name": "Declasse Tulip '72",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.1,
+        "acceleration": 4.8,
+        "asphalt": 3.4,
+        "off_road": 3.9,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/tulip"
+      ]
+    },
+    {
+      "id": "declasse-tulip-m-100-78",
+      "name": "Declasse Tulip M-100 '78",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.7,
+        "acceleration": 3.7,
+        "asphalt": 3.2,
+        "off_road": 3.8,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/tulip-m-100"
+      ]
+    },
+    {
+      "id": "declasse-vamos-74",
+      "name": "Declasse Vamos '74",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4,
+        "acceleration": 3.9,
+        "asphalt": 3.3,
+        "off_road": 3.7,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/vamos"
+      ]
+    },
+    {
+      "id": "declasse-walton-81",
+      "name": "Declasse Walton '81",
+      "make": "Declasse",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.8,
+        "acceleration": 3.8,
+        "asphalt": 3.6,
+        "off_road": 4.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/walton-l35"
+      ]
+    },
+    {
+      "id": "dinka-blista-85",
+      "name": "Dinka Blista '85",
+      "make": "Dinka",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 4.7,
+        "asphalt": 3.8,
+        "off_road": 4.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/blista-compact",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "dundreary-arcturus-93",
+      "name": "Dundreary Arcturus '93",
+      "make": "Dundreary",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7,
+        "acceleration": 5.0,
+        "asphalt": 3.6,
+        "off_road": 4.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/lincoln-mark-viii"
+      ]
+    },
+    {
+      "id": "dundreary-chino-65",
+      "name": "Dundreary Chino '65",
+      "make": "Dundreary",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.9,
+        "acceleration": 4.2,
+        "asphalt": 3.3,
+        "off_road": 4.0,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/chino"
+      ]
+    },
+    {
+      "id": "grotti-cheetah-95",
+      "name": "'95 Grotti Cheetah",
+      "make": "Grotti",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.6,
+        "acceleration": 5.9,
+        "asphalt": 6.5,
+        "off_road": 4.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.rockstargames.com/VI",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ultimate-edition-bonuses/",
+        "https://www.gtabase.com/gta-6/vehicles/cheetah-classic",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "imponte-phoenix-77",
+      "name": "Imponte Phoenix '77",
+      "make": "Imponte",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.3,
+        "acceleration": 4.7,
+        "asphalt": 3.4,
+        "off_road": 4.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/phoenix"
+      ]
+    },
+    {
+      "id": "imponte-ruiner-82",
+      "name": "Imponte Ruiner '82",
+      "make": "Imponte",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 4.6,
+        "asphalt": 3.7,
+        "off_road": 4.1,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/ruiner"
+      ]
+    },
+    {
+      "id": "interstate-ambulance",
+      "name": "Interstate Ambulance",
+      "make": "Interstate",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.8,
+        "acceleration": 2.3,
+        "asphalt": 3.0,
+        "off_road": 2.8,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/ambulance",
+        "https://gtascoop.com/wiki/vehicles/",
+        "https://www.youtube.com/watch?v=WxPHmJccWB4&t=1185s"
+      ]
+    },
+    {
+      "id": "interstate-benson-97",
+      "name": "Interstate Benson '97",
+      "make": "Interstate",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.4,
+        "acceleration": 1.7,
+        "asphalt": 2.6,
+        "off_road": 2.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/benson"
+      ]
+    },
+    {
+      "id": "interstate-stockade-99",
+      "name": "Interstate Stockade '99",
+      "make": "Interstate",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.4,
+        "acceleration": 1.4,
+        "asphalt": 2.9,
+        "off_road": 2.4,
+        "strength": 4.2
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/stockade"
+      ]
+    },
+    {
+      "id": "invetero-coquette-64",
+      "name": "Invetero Coquette '64",
+      "make": "Invetero",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.9,
+        "acceleration": 5.7,
+        "asphalt": 3.3,
+        "off_road": 4.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/coquette-classic"
+      ]
+    },
+    {
+      "id": "jobuilt-phantom-custom-81",
+      "name": "JoBuilt Phantom Custom '81",
+      "make": "JoBuilt",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.0,
+        "acceleration": 1.5,
+        "asphalt": 2.2,
+        "off_road": 2.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/phantom-custom"
+      ]
+    },
+    {
+      "id": "karin-allander",
+      "name": "Karin Allander",
+      "make": "Karin",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.6,
+        "acceleration": 4.4,
+        "asphalt": 3.9,
+        "off_road": 4.6,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/toyota-rav4-5th-gen",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "karin-asterope-gz",
+      "name": "Karin Asterope GZ",
+      "make": "Karin",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4,
+        "acceleration": 4.5,
+        "asphalt": 3.4,
+        "off_road": 4.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/asterope-gz",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "karin-feroci-98",
+      "name": "Karin Feroci '98",
+      "make": "Karin",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.0,
+        "acceleration": 5.4,
+        "asphalt": 4.0,
+        "off_road": 4.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/feroci"
+      ]
+    },
+    {
+      "id": "karin-futo-85",
+      "name": "Karin Futo '85",
+      "make": "Karin",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.3,
+        "acceleration": 4.5,
+        "asphalt": 3.5,
+        "off_road": 4.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/futo"
+      ]
+    },
+    {
+      "id": "karin-rebel-84",
+      "name": "Karin Rebel '84",
+      "make": "Karin",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.8,
+        "acceleration": 4.4,
+        "asphalt": 3.4,
+        "off_road": 6.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/rebel"
+      ]
+    },
+    {
+      "id": "maibatsu-manchez",
+      "name": "Maibatsu Manchez",
+      "make": "Maibatsu",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 4.8,
+        "asphalt": 5.1,
+        "off_road": 4.9,
+        "strength": 4.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/manchez",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "maibatsu-sanchez",
+      "name": "Maibatsu Sanchez",
+      "make": "Maibatsu",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 5.4,
+        "asphalt": 5.2,
+        "off_road": 4.9,
+        "strength": 4.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/sanchez",
+        "https://gtascoop.com/wiki/vehicles/",
+        "https://www.youtube.com/watch?v=FTGacY-ntXg&t=1925s"
+      ]
+    },
+    {
+      "id": "obey-8f-drafter",
+      "name": "Obey 8F Drafter",
+      "make": "Obey",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.3,
+        "acceleration": 6.6,
+        "asphalt": 5.0,
+        "off_road": 4.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/8f-drafter",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "obey-animus",
+      "name": "Obey Animus",
+      "make": "Obey",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.6,
+        "acceleration": 5.6,
+        "asphalt": 4.4,
+        "off_road": 4.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/audi-a7-rs7-2nd-gen"
+      ]
+    },
+    {
+      "id": "osprey-journey-78",
+      "name": "Osprey Journey '78",
+      "make": "Osprey",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.4,
+        "acceleration": 1.8,
+        "asphalt": 2.5,
+        "off_road": 2.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/journey"
+      ]
+    },
+    {
+      "id": "pegassi-infernus-96",
+      "name": "Pegassi Infernus '96",
+      "make": "Pegassi",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.1,
+        "acceleration": 7.3,
+        "asphalt": 6.5,
+        "off_road": 4.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/infernus-classic"
+      ]
+    },
+    {
+      "id": "pfister-astron",
+      "name": "Pfister Astron",
+      "make": "Pfister",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.3,
+        "acceleration": 6.5,
+        "asphalt": 5.1,
+        "off_road": 4.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/astron",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "pfister-comet-88",
+      "name": "Pfister Comet '88",
+      "make": "Pfister",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.1,
+        "acceleration": 6.4,
+        "asphalt": 6.5,
+        "off_road": 4.0,
+        "strength": 3.9
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/comet-retro-custom"
+      ]
+    },
+    {
+      "id": "schyster-woodland-85",
+      "name": "Schyster Woodland '85",
+      "make": "Schyster",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.8,
+        "acceleration": 3.4,
+        "asphalt": 3.3,
+        "off_road": 3.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/chrysler-lebaron-town-country"
+      ]
+    },
+    {
+      "id": "sirius-sungrazer-61",
+      "name": "Sirius Sungrazer '61",
+      "make": "Sirius",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.6,
+        "acceleration": 3.6,
+        "asphalt": 3.3,
+        "off_road": 3.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/mercury-comet-1st-gen"
+      ]
+    },
+    {
+      "id": "sirius-transgressor-67",
+      "name": "Sirius Transgressor '67",
+      "make": "Sirius",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 5.1,
+        "asphalt": 3.3,
+        "off_road": 4.3,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/sirius"
+      ]
+    },
+    {
+      "id": "ubermacht-apoc",
+      "name": "Übermacht Apoc",
+      "make": "Übermacht",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.8,
+        "acceleration": 5.4,
+        "asphalt": 4.3,
+        "off_road": 4.1,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/zion"
+      ]
+    },
+    {
+      "id": "ubermacht-sentinel-85",
+      "name": "Übermacht Sentinel '85",
+      "make": "Übermacht",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7,
+        "acceleration": 4.9,
+        "asphalt": 4.2,
+        "off_road": 3.7,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/sentinel-classic"
+      ]
+    },
+    {
+      "id": "vapid-aleutian",
+      "name": "Vapid Aleutian",
+      "make": "Vapid",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.3,
+        "acceleration": 5.1,
+        "asphalt": 4.3,
+        "off_road": 4.8,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/aleutian",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "vapid-dominator-65",
+      "name": "Vapid Dominator '65",
+      "make": "Vapid",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.1,
+        "acceleration": 5.6,
+        "asphalt": 3.7,
+        "off_road": 4.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/dominator-67",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "vapid-ganado-70",
+      "name": "Vapid Ganado '70",
+      "make": "Vapid",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7,
+        "acceleration": 5.3,
+        "asphalt": 3.6,
+        "off_road": 4.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/ganado"
+      ]
+    },
+    {
+      "id": "vapid-hustler-32",
+      "name": "Vapid Hustler '32",
+      "make": "Vapid",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.2,
+        "acceleration": 2.7,
+        "asphalt": 3.3,
+        "off_road": 3.0,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/hustler"
+      ]
+    },
+    {
+      "id": "vapid-reclaimer-70s",
+      "name": "Vapid Reclaimer '70s",
+      "make": "Vapid",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.8,
+        "acceleration": 2.7,
+        "asphalt": 3.0,
+        "off_road": 3.6,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/reclaimer"
+      ]
+    },
+    {
+      "id": "vapid-slamvan-56",
+      "name": "Vapid Slamvan '56",
+      "make": "Vapid",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.2,
+        "acceleration": 3.1,
+        "asphalt": 3.2,
+        "off_road": 3.4,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/slamvan"
+      ]
+    },
+    {
+      "id": "vapid-stanier-98",
+      "name": "Vapid Stanier '98",
+      "make": "Vapid",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 4.6,
+        "asphalt": 4.0,
+        "off_road": 4.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/gta-6/vehicles/stanier"
+      ]
+    },
+    {
+      "id": "whiffler-airport-bus",
+      "name": "Whiffler Airport Bus",
+      "make": "Whiffler",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.1,
+        "acceleration": 1.4,
+        "asphalt": 2.1,
+        "off_road": 2.5,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/airport-bus",
+        "https://gtascoop.com/wiki/vehicles/"
+      ]
+    },
+    {
+      "id": "willard-grouse-92",
+      "name": "Willard Grouse '92",
+      "make": "Willard",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.1,
+        "acceleration": 3.8,
+        "asphalt": 3.1,
+        "off_road": 3.6,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/buick-skylark-6th-gen"
+      ]
+    },
+    {
+      "id": "willard-lasso-90",
+      "name": "Willard Lasso '90",
+      "make": "Willard",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7,
+        "acceleration": 4.9,
+        "asphalt": 3.7,
+        "off_road": 4.2,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/buick-reatta-convertible"
+      ]
+    },
+    {
+      "id": "willard-moocher-83",
+      "name": "Willard Moocher '83",
+      "make": "Willard",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.5,
+        "acceleration": 1.4,
+        "asphalt": 2.8,
+        "off_road": 2.6,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/moocher"
+      ]
+    },
+    {
+      "id": "willard-trotter-95",
+      "name": "Willard Trotter '95",
+      "make": "Willard",
+      "source": "gta-atlas",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.4,
+        "acceleration": 1.6,
+        "asphalt": 2.8,
+        "off_road": 2.6,
+        "strength": 3.0
+      },
+      "source_urls": [
+        "https://www.gtabase.com/vehicles/gta-6/rexhall-rose-air"
+      ]
+    },
+    {
+      "id": "07-bravado-buffalo",
+      "name": "'07 Bravado Buffalo",
+      "make": "Bravado",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.2,
+        "acceleration": 5.4,
+        "asphalt": 4.3,
+        "off_road": 4.5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "19-bravado-buffalo",
+      "name": "'19 Bravado Buffalo",
+      "make": "Bravado",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.5,
+        "acceleration": 6.4,
+        "asphalt": 4.7,
+        "off_road": 4.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "20-declasse-impaler",
+      "name": "'20 Declasse Impaler",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.6,
+        "acceleration": 5.3,
+        "asphalt": 3.9,
+        "off_road": 4.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "32-vapid-hustler",
+      "name": "'32 Vapid Hustler",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.2,
+        "acceleration": 2.7,
+        "asphalt": 3.3,
+        "off_road": 3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "50-albany-hermes",
+      "name": "'50 Albany Hermes",
+      "make": "Albany",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.5,
+        "acceleration": 6.1,
+        "asphalt": 3.8,
+        "off_road": 4.5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "55-declasse-bobcat-500",
+      "name": "'55 Declasse Bobcat 500",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3,
+        "acceleration": 2.6,
+        "asphalt": 3.1,
+        "off_road": 2.8
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "55-vapid-stanier",
+      "name": "'55 Vapid Stanier",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.9,
+        "acceleration": 3.7,
+        "asphalt": 3.2,
+        "off_road": 3.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "56-vapid-slamvan",
+      "name": "'56 Vapid Slamvan",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.2,
+        "acceleration": 3.1,
+        "asphalt": 3.2,
+        "off_road": 3.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "59-albany-devanity",
+      "name": "'59 Albany Devanity",
+      "make": "Albany",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4,
+        "acceleration": 4.5,
+        "asphalt": 3.2,
+        "off_road": 4.2
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "61-sirius-sungrazer",
+      "name": "'61 Sirius Sungrazer",
+      "make": "Sirius",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.6,
+        "acceleration": 3.6,
+        "asphalt": 3.3,
+        "off_road": 3.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "acceleration": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "asphalt": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ],
+        "off_road": [
+          "https://www.ign.com/wikis/gta-6/Vehicles"
+        ]
+      }
+    },
+    {
+      "id": "64-declasse-mamba-gt",
+      "name": "'64 Declasse Mamba GT",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.9,
+        "acceleration": 7.2,
+        "asphalt": 6.3,
+        "off_road": 3.2
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "65-vapid-dominator",
+      "name": "'65 Vapid Dominator",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.1,
+        "acceleration": 5.6,
+        "asphalt": 3.7,
+        "off_road": 4.5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "67-transgressor",
+      "name": "'67 Transgressor",
+      "make": null,
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "67-vapid-dominator-buggy",
+      "name": "'67 Vapid Dominator Buggy",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5,
+        "acceleration": 6.1,
+        "asphalt": 3.5,
+        "off_road": 6.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "70-vapid-ganado",
+      "name": "'70 Vapid Ganado",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7,
+        "acceleration": 5.3,
+        "asphalt": 3.6,
+        "off_road": 4.5,
+        "strength": 3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "strength": [
+          "https://nettoge.com/gta6-vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "72-dinka-enduro",
+      "name": "'72 Dinka Enduro",
+      "make": "Dinka",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.9,
+        "acceleration": 5.7,
+        "asphalt": 5.2,
+        "off_road": 7.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "74-declasse-vamos",
+      "name": "'74 Declasse Vamos",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4,
+        "acceleration": 3.9
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "77-bf-bandito",
+      "name": "'77 BF Bandito",
+      "make": "BF",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.6,
+        "acceleration": 6,
+        "asphalt": 3.5,
+        "off_road": 7.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "78-osprey-journey",
+      "name": "'78 Osprey Journey",
+      "make": "Osprey",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.4,
+        "acceleration": 1.8,
+        "asphalt": 2.5,
+        "off_road": 2.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "80-declasse-impaler",
+      "name": "'80 Declasse Impaler",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.1,
+        "acceleration": 4,
+        "asphalt": 3.4,
+        "off_road": 3.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "81-jobuilt-phantom-custom",
+      "name": "'81 Jobuilt Phantom Custom",
+      "make": "Jobuilt",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-service-vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "82-canis-crawler",
+      "name": "'82 Canis Crawler",
+      "make": "Canis",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.7,
+        "acceleration": 3,
+        "asphalt": 3.3,
+        "off_road": 6.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "84-declasse-bobcat-xl",
+      "name": "'84 Declasse Bobcat XL",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.2
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "85-dinka-blista",
+      "name": "'85 Dinka Blista",
+      "make": "Dinka",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "85-karin-futo",
+      "name": "'85 Karin Futo",
+      "make": "Karin",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.3,
+        "acceleration": 4.5,
+        "asphalt": 3.5,
+        "off_road": 4.2
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "85-ubermacht-sentinel",
+      "name": "'85 Ubermacht Sentinel",
+      "make": "Ubermacht",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7,
+        "acceleration": 4.9,
+        "asphalt": 4.2,
+        "off_road": 3.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "88-pfister-comet",
+      "name": "'88 Pfister Comet",
+      "make": "Pfister",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.1,
+        "acceleration": 6.4,
+        "asphalt": 6.5,
+        "off_road": 4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "93-dundreary-arcturus",
+      "name": "'93 Dundreary Arcturus",
+      "make": "Dundreary",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "95-annis-hellion",
+      "name": "'95 Annis Hellion",
+      "make": "Annis",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.1,
+        "acceleration": 3.4,
+        "asphalt": 3,
+        "off_road": 6.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "95-bravado-bison-900",
+      "name": "'95 Bravado Bison 900",
+      "make": "Bravado",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.1,
+        "acceleration": 4.6,
+        "asphalt": 2.8,
+        "off_road": 6.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "95-grotti-cheetah",
+      "name": "'95 Grotti Cheetah",
+      "make": "Grotti",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.6,
+        "asphalt": 6.5,
+        "off_road": 4.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "96-pegassi-infernus",
+      "name": "'96 Pegassi Infernus",
+      "make": "Pegassi",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.1,
+        "acceleration": 7.3,
+        "asphalt": 6.5,
+        "off_road": 4.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "97-interstate-benson",
+      "name": "'97 Interstate Benson",
+      "make": "Interstate",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "97-maibatsu-penumbra-ff",
+      "name": "'97 Maibatsu Penumbra FF",
+      "make": "Maibatsu",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.1,
+        "acceleration": 5.5,
+        "asphalt": 4.4,
+        "off_road": 4.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "98-declasse-burrito",
+      "name": "'98 Declasse Burrito",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.4,
+        "acceleration": 3.8,
+        "asphalt": 3.4,
+        "off_road": 3.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "albany-v-str",
+      "name": "Albany V-STR",
+      "make": "Albany",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7,
+        "acceleration": 7.2,
+        "asphalt": 4.5,
+        "off_road": 4.5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "ascot-paragon",
+      "name": "Ascot Paragon",
+      "make": "Ascot",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.2,
+        "acceleration": 7.2,
+        "asphalt": 5.8,
+        "off_road": 3.9
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "benefactor-dubsta",
+      "name": "Benefactor Dubsta",
+      "make": "Benefactor",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7,
+        "acceleration": 5.5,
+        "asphalt": 3.9,
+        "off_road": 5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "benefactor-shafter-v12",
+      "name": "Benefactor Shafter V12",
+      "make": "Benefactor",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6,
+        "acceleration": 6.6,
+        "asphalt": 4.5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "bravado-banshee",
+      "name": "Bravado Banshee",
+      "make": "Bravado",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6,
+        "acceleration": 6.3,
+        "asphalt": 5.8,
+        "off_road": 3.8
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "bravado-gauntlet-hellfire",
+      "name": "Bravado Gauntlet Hellfire",
+      "make": "Bravado",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.8,
+        "acceleration": 7.8,
+        "off_road": 3.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "brute-police-riot",
+      "name": "Brute Police Riot",
+      "make": "Brute",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-service-vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "buckingham-jubilee",
+      "name": "Buckingham Jubilee",
+      "make": "Buckingham",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.4,
+        "acceleration": 6.1,
+        "asphalt": 4.4,
+        "off_road": 5.1
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "buckingham-windsor-drop",
+      "name": "Buckingham Windsor Drop",
+      "make": "Buckingham",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6,
+        "acceleration": 6.9,
+        "asphalt": 4.7,
+        "off_road": 4.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "declasse-akane",
+      "name": "Declasse Akane",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "declasse-yosemite-1500",
+      "name": "Declasse Yosemite 1500",
+      "make": "Declasse",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.3,
+        "acceleration": 4.5,
+        "asphalt": 3.7,
+        "off_road": 4.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "emperor-sultan",
+      "name": "Emperor Sultan",
+      "make": "Emperor",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.9,
+        "acceleration": 6.1,
+        "asphalt": 4.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "gallivanter-baller",
+      "name": "Gallivanter Baller",
+      "make": "Gallivanter",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.1
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "gallivanter-baller-st-d",
+      "name": "Gallivanter Baller ST-D",
+      "make": "Gallivanter",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.3,
+        "acceleration": 6.4,
+        "asphalt": 4.2,
+        "off_road": 5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "grandforma-zorrusso",
+      "name": "Grandforma Zorrusso",
+      "make": "Grandforma",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.5,
+        "acceleration": 7.8,
+        "asphalt": 7.1,
+        "off_road": 3.8
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "grotti-carbonizzare",
+      "name": "Grotti Carbonizzare",
+      "make": "Grotti",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.3,
+        "acceleration": 7.1,
+        "asphalt": 6,
+        "off_road": 3.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "grotti-itali-rsx",
+      "name": "Grotti Itali RSX",
+      "make": "Grotti",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.5,
+        "acceleration": 8.1,
+        "asphalt": 7,
+        "off_road": 3.8
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "interstate-ambulance",
+      "name": "Interstate Ambulance",
+      "make": "Interstate",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2.8
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "invetero-coquette",
+      "name": "Invetero Coquette",
+      "make": "Invetero",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.1,
+        "acceleration": 6.8,
+        "asphalt": 5.5,
+        "off_road": 3.9
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "invetero-coquette-d10",
+      "name": "Invetero Coquette D10",
+      "make": "Invetero",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7,
+        "acceleration": 7.5,
+        "asphalt": 6.5,
+        "off_road": 3.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "karin-allander",
+      "name": "Karin Allander",
+      "make": "Karin",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "karin-asterope-gz",
+      "name": "Karin Asterope GZ",
+      "make": "Karin",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "karin-contender",
+      "name": "Karin Contender",
+      "make": "Karin",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 5.5,
+        "asphalt": 3.4,
+        "off_road": 6.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "maibatsu-boomazoom",
+      "name": "Maibatsu Boomazoom",
+      "make": "Maibatsu",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 0.2,
+        "acceleration": 0.1,
+        "asphalt": 0.2,
+        "off_road": 0.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "maibatsu-manchez",
+      "name": "Maibatsu Manchez",
+      "make": "Maibatsu",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.9,
+        "acceleration": 5.8,
+        "asphalt": 5.2,
+        "off_road": 7.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "maibatsu-sanchez",
+      "name": "Maibatsu Sanchez",
+      "make": "Maibatsu",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.9,
+        "asphalt": 5.2,
+        "off_road": 7.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "mer-can-outlaw",
+      "name": "Mer-Can Outlaw",
+      "make": "Mer-Can",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.3,
+        "acceleration": 5.8,
+        "asphalt": 3.2,
+        "off_road": 8.4
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "nagasaki-carbon-rs",
+      "name": "Nagasaki Carbon RS",
+      "make": "Nagasaki",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.7,
+        "acceleration": 7.7,
+        "asphalt": 7.6,
+        "off_road": 2.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "nagasaki-sfb-1000",
+      "name": "Nagasaki SFB 1000",
+      "make": "Nagasaki",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.1,
+        "acceleration": 8.1,
+        "asphalt": 8.1,
+        "off_road": 2.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "obey-8f-drafter",
+      "name": "Obey 8F Drafter",
+      "make": "Obey",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "obey-animus",
+      "name": "Obey Animus",
+      "make": "Obey",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "ocelot-jugular",
+      "name": "Ocelot Jugular",
+      "make": "Ocelot",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.5,
+        "acceleration": 7.3,
+        "asphalt": 5.8,
+        "off_road": 4.5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "pegassi-tempesta",
+      "name": "Pegassi Tempesta",
+      "make": "Pegassi",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.6,
+        "acceleration": 7.8,
+        "asphalt": 6.9,
+        "off_road": 3.8
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "pegassi-toros",
+      "name": "Pegassi Toros",
+      "make": "Pegassi",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6,
+        "acceleration": 7,
+        "asphalt": 4.6,
+        "off_road": 5.1
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "pegassi-vitello",
+      "name": "Pegassi Vitello",
+      "make": "Pegassi",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 8.2,
+        "acceleration": 8.4,
+        "asphalt": 8.2,
+        "off_road": 3.8,
+        "strength": 3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "strength": [
+          "https://nettoge.com/gta6-vitello/"
+        ]
+      }
+    },
+    {
+      "id": "pfister-astron",
+      "name": "Pfister Astron",
+      "make": "Pfister",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 5.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "pfister-comet-s2",
+      "name": "Pfister Comet S2",
+      "make": "Pfister",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.7,
+        "acceleration": 8,
+        "asphalt": 7.6,
+        "off_road": 3.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "pfister-neon",
+      "name": "Pfister Neon",
+      "make": "Pfister",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.1,
+        "acceleration": 7.4,
+        "asphalt": 5.9,
+        "off_road": 3.9
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "piccia-furia",
+      "name": "Piccia Furia",
+      "make": "Piccia",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 7.8,
+        "acceleration": 8.2,
+        "asphalt": 7.3,
+        "off_road": 3.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "principe-alvino-v1",
+      "name": "Principe Alvino V1",
+      "make": "Principe",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 6.9,
+        "acceleration": 7.9,
+        "asphalt": 7.9,
+        "off_road": 2.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "progen-emerus",
+      "name": "Progen Emerus",
+      "make": "Progen",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 8.3,
+        "acceleration": 8.3,
+        "asphalt": 8.4,
+        "off_road": 3.4,
+        "strength": 3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "strength": [
+          "https://nettoge.com/gta6-emerus/"
+        ]
+      }
+    },
+    {
+      "id": "ubermacht-apoc",
+      "name": "Übermacht Apoc",
+      "make": "Übermacht",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.8
+      },
+      "metric_sources": {
+        "speed": [
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ]
+      }
+    },
+    {
+      "id": "ubermacht-rebla-gts",
+      "name": "Ubermacht Rebla GTS",
+      "make": "Ubermacht",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.7,
+        "acceleration": 5.8,
+        "asphalt": 4.5,
+        "off_road": 5
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "vapid-aleutian",
+      "name": "Vapid Aleutian",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.3,
+        "acceleration": 5.1,
+        "asphalt": 4.3,
+        "off_road": 4.8
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/",
+          "https://www.gtabase.com/grand-theft-auto-vi/vehicles/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "vapid-montagne-xl",
+      "name": "Vapid Montagne XL",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 3.8,
+        "acceleration": 3.7,
+        "asphalt": 3.5,
+        "off_road": 4.2
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "vapid-reclaimer",
+      "name": "Vapid Reclaimer",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4,
+        "acceleration": 5.3,
+        "asphalt": 3.2,
+        "off_road": 6.7
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "vapid-riata",
+      "name": "Vapid Riata",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4,
+        "acceleration": 5.7,
+        "asphalt": 3.8,
+        "off_road": 6.6
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "vapid-stanier-g2",
+      "name": "Vapid Stanier G2",
+      "make": "Vapid",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.5,
+        "acceleration": 4.7,
+        "asphalt": 4.2,
+        "off_road": 4.3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "western-nightblade",
+      "name": "Western Nightblade",
+      "make": "Western",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4,
+        "acceleration": 5.9,
+        "asphalt": 5.8,
+        "off_road": 3
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "asphalt": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "western-zombie-bobber",
+      "name": "Western Zombie Bobber",
+      "make": "Western",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 4.4,
+        "acceleration": 5.3,
+        "off_road": 2.9
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "acceleration": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ],
+        "off_road": [
+          "https://nettoge.com/gta6-fastest-car/"
+        ]
+      }
+    },
+    {
+      "id": "whiffler-dashound",
+      "name": "Whiffler Dashound",
+      "make": "Whiffler",
+      "source": "timesaver",
+      "kind": "reported_panel_setup_unspecified",
+      "metrics": {
+        "speed": 2
+      },
+      "metric_sources": {
+        "speed": [
+          "https://nettoge.com/gta6-service-vehicles/"
+        ]
+      }
+    }
+  ]
+}
